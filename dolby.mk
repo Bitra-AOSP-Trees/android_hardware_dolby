@@ -53,9 +53,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     init.dolby.rc
 
-# DolbyManager
+# LunarisDolby
 PRODUCT_PACKAGES += \
-    OplusDolby
+    LunarisDolby
 
 # Overlays    
 PRODUCT_PACKAGES += \
